@@ -20,3 +20,6 @@ Use a sentiment analyzer to quantify cryptocurrency-related news and social medi
   * Is there an AWS product for this?
 * Tool for generating graphs
 * Paper trader to track/test results
+
+### Tools
+* Python env manager: https://realpython.com/python-virtual-environments-a-primer/
