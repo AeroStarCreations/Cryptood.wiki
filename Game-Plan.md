@@ -26,10 +26,10 @@
 
 # Function
 1. What triggers the program to run?
-   1. What franework to run on
+   1. What framework to run on
 
-# User interface
-1. Pick a webframe work
+# User Interface
+1. Pick a web framework
 1. How to retrieve the data
 1. How to display data
    1. Google Website Designer
