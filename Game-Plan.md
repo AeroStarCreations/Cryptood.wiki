@@ -1,5 +1,10 @@
 # Crypto Data
 1. Where to get the info?
+1. What type of info?
+   1. Buy/Sell
+   1. Talked about coins
+   1. Future idea:
+      1. Look for buy/sell limits. Resistance levels, buy/sell indicators
 1. How are we storing?
 1. How long are we storing?
 1. How many coins do we want to store data on?
